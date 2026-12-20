@@ -12,15 +12,15 @@ An interactive 2D intelligent warehouse simulation platform where multiple auton
 
 ### Overview dashboard
 
-![SwarmWare AI overview dashboard](docs/screenshots/overview-dashboard.png)
+![SwarmWare AI overview dashboard](screenshots/overview-dashboard.png)
 
 ### AI algorithms
 
-![Implemented pathfinding and task-allocation algorithms](docs/screenshots/ai-algorithms.png)
+![Implemented pathfinding and task-allocation algorithms](screenshots/ai-algorithms.png)
 
 ### Warehouse simulation
 
-![Warehouse simulation with robot routes and grid metrics](docs/screenshots/warehouse-simulation.png)
+![Warehouse simulation with robot routes and grid metrics](screenshots/warehouse-simulation.png)
 
 ---
 
