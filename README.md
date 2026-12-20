@@ -8,6 +8,22 @@ An interactive 2D intelligent warehouse simulation platform where multiple auton
 
 ---
 
+## Screenshots
+
+### Overview dashboard
+
+![SwarmWare AI overview dashboard](docs/screenshots/overview-dashboard.png)
+
+### AI algorithms
+
+![Implemented pathfinding and task-allocation algorithms](docs/screenshots/ai-algorithms.png)
+
+### Warehouse simulation
+
+![Warehouse simulation with robot routes and grid metrics](docs/screenshots/warehouse-simulation.png)
+
+---
+
 ## Current Status
 
 The frontend includes an interactive warehouse editor and a multi-robot simulation. Phase 04 pathfinding is calculated by the FastAPI backend:
@@ -92,6 +108,11 @@ Swarmware AI/
 │   ├── .env.example
 │   ├── main.py
 │   └── requirements.txt
+├── docs/
+│   └── screenshots/
+│       ├── overview-dashboard.png
+│       ├── ai-algorithms.png
+│       └── warehouse-simulation.png
 ├── .gitignore
 └── README.md
 ```
